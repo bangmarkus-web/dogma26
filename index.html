@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="dogma26 — a manifesto for recording music.">
+<title>dogma26 — manifesto</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="signatories.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="#top">dogma26<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#manifesto">Manifesto</a><a href="#signatories">Signatories</a><a href="#certificate">Certificate</a>
+  </nav>
+</header>
+<main id="top">
+<section class="intro">
+  <div class="edition"><span>Recording manifesto</span><span>December 2026</span></div>
+  <h1>dogma26<span>.</span></h1>
+  <div class="intro-bottom">
+    <p class="thesis">Music recorded under constraint.</p>
+    <p class="intro-copy">Inspired by the Danish film movement Dogme 95, dogma26 is a set of voluntary restrictions on the recording and release of music. The intention is to make the act of recording inseparable from the place and time in which it takes place.</p>
+  </div>
+</section>
+<section id="manifesto" class="section manifesto">
+  <header class="section-heading"><h2>Manifesto</h2><p>Five rules for recording and releasing music.</p></header>
+  <ol class="rules">
+    <li><span class="rule-number">01</span><p>recording must be done on location. no direct input, only room recording (if a particular room sound is necessary for the song, a location must be chosen where this sound is to be found)</p></li>
+    <li><span class="rule-number">02</span><p>to avoid superficial action, the recording must be made using only four tracks. if additional tracks are needed, overdubbing and tape tricks must be utilized.</p></li>
+    <li><span class="rule-number">03</span><p>effects must be applied during the recording process. no post-fx are allowed except limiter, compressor and EQ.</p></li>
+    <li><span class="rule-number">04</span><p>tracklist must be in chronological order, and can not be curated after the fact.</p></li>
+    <li><span class="rule-number">05</span><p>the creator must only be credited using an artist name, and not their birth name.</p></li>
+  </ol>
+</section>
+<section id="signatories" class="section">
+  <header class="section-heading"><h2>Signatories</h2><p>Artists who have signed the manifesto.</p></header>
+  <ul id="signatory-list" class="signatories"></ul>
+  <p id="signatory-empty" class="empty">No signatories listed yet.</p>
+</section>
+<section id="certificate" class="section certificate-section">
+  <header class="section-heading"><h2>Certificate</h2><p>A self-declaration of compliance for each dogma26 release. Enter the release details, affirm the five rules and save a printable certificate.</p></header>
+  <div class="certificate-grid">
+    <form id="certificate-form" class="certificate-form">
+      <label>Artist name<input name="artist" required maxlength="120" placeholder="Artist or alias" autocomplete="off"></label>
+      <label>Release title<input name="release" required maxlength="150" placeholder="Title of the release"></label>
+      <div class="field-pair"><label>Recorded<input name="recorded" required maxlength="100" placeholder="e.g. December 2026"></label><label>Location<input name="location" required maxlength="120" placeholder="e.g. Bergen, Norway"></label></div>
+      <label>Recording medium (optional)<input name="medium" maxlength="120" placeholder="e.g. iPhone, four-track app"></label>
+      <label>Date signed<input name="signed" type="date" required></label>
+      <fieldset><legend>I affirm that this release complies with:</legend>
+        <label class="check"><input type="checkbox" required> On-location room recording only</label>
+        <label class="check"><input type="checkbox" required> Four-track recording</label>
+        <label class="check"><input type="checkbox" required> Effects during recording; only permitted post-FX</label>
+        <label class="check"><input type="checkbox" required> Chronological tracklist</label>
+        <label class="check"><input type="checkbox" required> Artist-name credit only</label>
+      </fieldset>
+      <button type="submit">Print / save as PDF</button>
+      <p class="form-note">No information is submitted or stored. This certificate is an artist's declaration, not an independent verification.</p>
+    </form>
+    <div class="certificate-wrap">
+      <article id="certificate-paper" class="paper" aria-label="Certificate preview">
+        <div class="paper-header"><span>dogma26.</span><span>Certificate of compliance</span></div>
+        <p id="certificate-status" class="paper-status">DRAFT — NOT YET AFFIRMED</p>
+        <h3 id="p-release">Release title</h3>
+        <p id="p-artist" class="paper-artist">Artist name</p>
+        <p class="declaration">This work was created in compliance with dogma26.</p>
+        <dl class="paper-meta">
+          <div><dt>Recorded</dt><dd id="p-recorded">—</dd></div>
+          <div><dt>Location</dt><dd id="p-location">—</dd></div>
+          <div id="medium-row" hidden><dt>Medium</dt><dd id="p-medium">—</dd></div>
+          <div><dt>Signed</dt><dd id="p-signed">—</dd></div>
+        </dl>
+        <div class="paper-footer"><div><span id="p-signature">Artist name</span><small>Artist's declaration</small></div><div class="stamp" aria-hidden="true">dogma<span>26</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>dogma26.</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
