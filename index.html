@@ -13,7 +13,7 @@
 <header class="masthead">
   <h1 class="brand"><a href="#top">dogma26<span>.</span></a></h1>
   <nav aria-label="Main navigation">
-    <a href="#manifesto">Manifesto</a><a href="#signatories">Signatories</a><a href="#certificate">Apply</a>
+    <a href="#manifesto">Manifesto</a><a href="#signatories">Signatories</a>
   </nav>
 </header>
 <main id="top">
@@ -37,37 +37,17 @@
     <li><span class="rule-number">04</span><p>tracklist must be in chronological order, and can not be curated after the fact.</p></li>
     <li><span class="rule-number">05</span><p>the creator must only be credited using an artist name, and not their birth name.</p></li>
   </ol>
+  <div class="manifesto-signoff">
+    <p>Bergen, Sunday 13 December 2026</p>
+    <p>on behalf of dogma26</p>
+    <p>Markus Bang</p>
+    <!-- Add the original handwritten signature image here when supplied. -->
+  </div>
 </section>
 <section id="signatories" class="section">
   <header class="section-heading"><h2>Signatories</h2><p>Artists who have signed the manifesto.</p></header>
   <ul id="signatory-list" class="signatories"></ul>
   <p id="signatory-empty" class="empty">No signatories listed yet.</p>
-</section>
-<section id="certificate" class="section certificate-section">
-  <header class="section-heading"><h2>Apply for a certificate</h2><p>All applications are reviewed manually. A dogma26 certificate is issued only after the release has been verified and approved.</p></header>
-  <form id="application-form" class="certificate-form">
-    <label>Artist name<input name="artist" required maxlength="120" placeholder="Artist or alias" autocomplete="off"></label>
-    <label>Release title<input name="release" required maxlength="150" placeholder="Title of the release"></label>
-    <div class="field-pair"><label>Recorded<input name="recorded" required maxlength="100" placeholder="e.g. December 2026"></label><label>Location<input name="location" required maxlength="120" placeholder="e.g. Bergen, Norway"></label></div>
-    <label>Recording medium<input name="medium" required maxlength="120" placeholder="e.g. iPhone, four-track app"></label>
-    <label>Release or listening link (if available)<input name="releaseLink" type="url" maxlength="300" placeholder="https://"></label>
-    <label>Recording process and supporting documentation<textarea name="documentation" required maxlength="1600" rows="5"></textarea></label>
-    <fieldset><legend>I affirm that this release complies with:</legend>
-      <label class="check"><input type="checkbox" required> On-location room recording only</label>
-      <label class="check"><input type="checkbox" required> Four-track recording</label>
-      <label class="check"><input type="checkbox" required> Effects during recording; only permitted post-FX</label>
-      <label class="check"><input type="checkbox" required> Chronological tracklist</label>
-      <label class="check"><input type="checkbox" required> Artist-name credit only</label>
-    </fieldset>
-    <div class="application-actions">
-      <button type="submit" disabled>Open email draft</button>
-      <button type="button" class="secondary-button" id="copy-application" disabled>Copy application</button>
-    </div>
-    <p class="form-note">Email the application to <a href="mailto:bangmarkus@gmail.com">bangmarkus@gmail.com</a>. You can attach additional documentation in your email. You must send the email yourself; the site does not submit or store your application.</p>
-    <p id="application-status" class="form-note" role="status" aria-live="polite"></p>
-    <label id="application-preview" hidden>Prepared application<textarea id="application-text" rows="9" readonly></textarea></label>
-    <noscript><p>Please email your application directly to <a href="mailto:bangmarkus@gmail.com">bangmarkus@gmail.com</a>.</p></noscript>
-  </form>
 </section>
 </main>
 <footer><span>dogma26.</span><a href="#top">Back to top</a></footer>
