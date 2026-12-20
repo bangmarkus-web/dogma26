@@ -15,4 +15,6 @@ for (const entry of signatories) {
   }
   list.append(li);
 }
-document.querySelector("#signatory-empty").hidden = list.children.length > 0;
+const hasSignatories = list.children.length > 0;
+document.querySelector("#signatories").hidden = !hasSignatories;
+document.querySelector("#signatories-link").hidden = !hasSignatories;
