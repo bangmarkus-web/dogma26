@@ -3,3 +3,5 @@
 
 
 .manifesto-signoff{margin-top:42px;padding-left:calc(clamp(48px,12vw,130px) + 12px)}.manifesto-signoff p{margin:0 0 14px}.manifesto-signoff p:last-of-type{margin-bottom:0}@media(max-width:460px){.manifesto-signoff{padding-left:0;margin-top:34px}}
+
+.manifesto-signature{display:block;width:212px;max-width:100%;height:auto;margin-top:10px}
