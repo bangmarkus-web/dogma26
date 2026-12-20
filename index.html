@@ -11,15 +11,14 @@
 </head>
 <body>
 <header class="masthead">
-  <a class="brand" href="#top">dogma26<span>.</span></a>
+  <h1 class="brand"><a href="#top">dogma26<span>.</span></a></h1>
   <nav aria-label="Main navigation">
-    <a href="#manifesto">Manifesto</a><a href="#signatories">Signatories</a><a href="#certificate">Certificate</a>
+    <a href="#manifesto">Manifesto</a><a href="#signatories">Signatories</a><a href="#certificate">Apply</a>
   </nav>
 </header>
 <main id="top">
 <section class="intro">
-  <div class="edition"><span>Recording manifesto</span><span>December 2026</span></div>
-  <h1>dogma26<span>.</span></h1>
+  <div class="edition"><span>December 2026</span></div>
   <div class="intro-copy">
     <p>dogma26 is a movement founded by Norwegian musicians in 2026.</p>
     <p>dogma26 has the expressed goal of countering «certain tendencies» in music today.<br>
@@ -45,41 +44,30 @@
   <p id="signatory-empty" class="empty">No signatories listed yet.</p>
 </section>
 <section id="certificate" class="section certificate-section">
-  <header class="section-heading"><h2>Certificate</h2><p>A self-declaration of compliance for each dogma26 release. Enter the release details, affirm the five rules and save a printable certificate.</p></header>
-  <div class="certificate-grid">
-    <form id="certificate-form" class="certificate-form">
-      <label>Artist name<input name="artist" required maxlength="120" placeholder="Artist or alias" autocomplete="off"></label>
-      <label>Release title<input name="release" required maxlength="150" placeholder="Title of the release"></label>
-      <div class="field-pair"><label>Recorded<input name="recorded" required maxlength="100" placeholder="e.g. December 2026"></label><label>Location<input name="location" required maxlength="120" placeholder="e.g. Bergen, Norway"></label></div>
-      <label>Recording medium (optional)<input name="medium" maxlength="120" placeholder="e.g. iPhone, four-track app"></label>
-      <label>Date signed<input name="signed" type="date" required></label>
-      <fieldset><legend>I affirm that this release complies with:</legend>
-        <label class="check"><input type="checkbox" required> On-location room recording only</label>
-        <label class="check"><input type="checkbox" required> Four-track recording</label>
-        <label class="check"><input type="checkbox" required> Effects during recording; only permitted post-FX</label>
-        <label class="check"><input type="checkbox" required> Chronological tracklist</label>
-        <label class="check"><input type="checkbox" required> Artist-name credit only</label>
-      </fieldset>
-      <button type="submit">Print / save as PDF</button>
-      <p class="form-note">No information is submitted or stored. This certificate is an artist's declaration, not an independent verification.</p>
-    </form>
-    <div class="certificate-wrap">
-      <article id="certificate-paper" class="paper" aria-label="Certificate preview">
-        <div class="paper-header"><span>dogma26.</span><span>Certificate of compliance</span></div>
-        <p id="certificate-status" class="paper-status">DRAFT — NOT YET AFFIRMED</p>
-        <h3 id="p-release">Release title</h3>
-        <p id="p-artist" class="paper-artist">Artist name</p>
-        <p class="declaration">This work was created in compliance with dogma26.</p>
-        <dl class="paper-meta">
-          <div><dt>Recorded</dt><dd id="p-recorded">—</dd></div>
-          <div><dt>Location</dt><dd id="p-location">—</dd></div>
-          <div id="medium-row" hidden><dt>Medium</dt><dd id="p-medium">—</dd></div>
-          <div><dt>Signed</dt><dd id="p-signed">—</dd></div>
-        </dl>
-        <div class="paper-footer"><div><span id="p-signature">Artist name</span><small>Artist's declaration</small></div><div class="stamp" aria-hidden="true">dogma<span>26</span></div></div>
-      </article>
+  <header class="section-heading"><h2>Apply for a certificate</h2><p>All applications are reviewed manually. A dogma26 certificate is issued only after the release has been verified and approved.</p></header>
+  <form id="application-form" class="certificate-form">
+    <label>Artist name<input name="artist" required maxlength="120" placeholder="Artist or alias" autocomplete="off"></label>
+    <label>Release title<input name="release" required maxlength="150" placeholder="Title of the release"></label>
+    <div class="field-pair"><label>Recorded<input name="recorded" required maxlength="100" placeholder="e.g. December 2026"></label><label>Location<input name="location" required maxlength="120" placeholder="e.g. Bergen, Norway"></label></div>
+    <label>Recording medium<input name="medium" required maxlength="120" placeholder="e.g. iPhone, four-track app"></label>
+    <label>Release or listening link (if available)<input name="releaseLink" type="url" maxlength="300" placeholder="https://"></label>
+    <label>Recording process and supporting documentation<textarea name="documentation" required maxlength="1600" rows="5"></textarea></label>
+    <fieldset><legend>I affirm that this release complies with:</legend>
+      <label class="check"><input type="checkbox" required> On-location room recording only</label>
+      <label class="check"><input type="checkbox" required> Four-track recording</label>
+      <label class="check"><input type="checkbox" required> Effects during recording; only permitted post-FX</label>
+      <label class="check"><input type="checkbox" required> Chronological tracklist</label>
+      <label class="check"><input type="checkbox" required> Artist-name credit only</label>
+    </fieldset>
+    <div class="application-actions">
+      <button type="submit" disabled>Open email draft</button>
+      <button type="button" class="secondary-button" id="copy-application" disabled>Copy application</button>
     </div>
-  </div>
+    <p class="form-note">Email the application to <a href="mailto:bangmarkus@gmail.com">bangmarkus@gmail.com</a>. You can attach additional documentation in your email. You must send the email yourself; the site does not submit or store your application.</p>
+    <p id="application-status" class="form-note" role="status" aria-live="polite"></p>
+    <label id="application-preview" hidden>Prepared application<textarea id="application-text" rows="9" readonly></textarea></label>
+    <noscript><p>Please email your application directly to <a href="mailto:bangmarkus@gmail.com">bangmarkus@gmail.com</a>.</p></noscript>
+  </form>
 </section>
 </main>
 <footer><span>dogma26.</span><a href="#top">Back to top</a></footer>
